@@ -75,7 +75,6 @@ Third-party service (Stripe, GitHub, etc.)
 | Real-time | Server-Sent Events (SSE) |
 | Frontend | Next.js + TypeScript |
 | Local Dev | Docker Compose |
-| Production | Fly.io |
 
 ---
 
@@ -194,20 +193,6 @@ curl -N http://localhost:8081/api/drops/a3f9bc72/stream \
 | Method | Endpoint | Auth | Description |
 |--------|----------|------|-------------|
 | `GET` | `/api/drops/:slug/stream` | Bearer token | SSE stream — real-time webhook events |
-
----
-
-## Roadmap (V2)
-
-- [ ] Replay webhook to a target URL
-- [ ] Custom response codes and body
-- [ ] Local tunnel CLI (forward to localhost)
-- [ ] Multiple Drops per user (requires accounts)
-- [ ] Team sharing and collaboration
-- [ ] Longer history retention (30–90 days)
-- [ ] Webhook signature verification (Stripe, GitHub)
-- [ ] Redis-backed rate limiting (multi-instance)
-- [ ] Dead-letter queue for failed events
 
 ---
 
